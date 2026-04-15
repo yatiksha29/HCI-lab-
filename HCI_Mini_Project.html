@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Town Café</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {margin:0;font-family:'Poppins',sans-serif;background:#fafafa;color:#222;}
+header {display:flex;justify-content:space-between;padding:20px 50px;background:white;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,0.1);} 
+nav a {margin:0 15px;text-decoration:none;color:#333;font-weight:500;}
+.hero {height:90vh;background:url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;background-blend-mode:overlay;background-color:rgba(0,0,0,0.5);} 
+.hero h1 {font-size:60px;margin:0;}
+.hero p {font-size:20px;margin:10px 0;}
+.hero button {padding:12px 25px;border:none;background:#ff7a18;color:white;border-radius:25px;cursor:pointer;}
+.section {padding:70px 50px;text-align:center;}
+.carousel {position:relative;max-width:800px;margin:auto;}
+.carousel img {width:100%;border-radius:15px;height:350px;object-fit:cover;}
+.arrow {position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.5);color:white;border:none;padding:10px 15px;cursor:pointer;border-radius:50%;}
+.arrow.left {left:10px;}
+.arrow.right {right:10px;}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card {background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.1);transition:0.3s;}
+.card img {width:100%;height:180px;object-fit:cover;}
+.card-content {padding:15px;}
+.card:hover {transform:translateY(-8px);} 
+.activities {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+footer {background:#222;color:white;text-align:center;padding:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<h2>New Town Café</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#ambience">Ambience</a>
+<a href="#menu">Menu</a>
+<a href="#activities">Activities</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Welcome to New Town Café</h1>
+<p>Experience the perfect blend of taste, vibe & culture</p>
+<button onclick="scrollToSection('menu')">Explore Menu</button>
+</div>
+</section>
+
+<section class="section" id="ambience">
+<h2>Our Ambience</h2>
+<div class="carousel">
+<button class="arrow left" onclick="prevImage()">❮</button>
+<img id="carousel-img" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24">
+<button class="arrow right" onclick="nextImage()">❯</button>
+</div>
+</section>
+
+<section class="section" id="menu">
+<h2>Our Global Menu</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"><div class="card-content"><h3>Italian Pasta</h3><p>Authentic creamy & rich flavors</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"><div class="card-content"><h3>Japanese Sushi</h3><p>Fresh handcrafted rolls</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349"><div class="card-content"><h3>American Burgers</h3><p>Juicy grilled perfection</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e"><div class="card-content"><h3>Desserts</h3><p>Sweet delights & bakery treats</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"><div class="card-content"><h3>Pizza</h3><p>Stone-baked Italian pizza</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"><div class="card-content"><h3>Indian Thali</h3><p>Traditional flavors in one plate</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246"><div class="card-content"><h3>Chinese Noodles</h3><p>Wok-tossed spicy noodles</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589"><div class="card-content"><h3>Coffee Specials</h3><p>Freshly brewed premium coffee</p></div></div>
+</div>
+</section>
+
+<section class="section" id="activities">
+<h2>Fun Activities</h2>
+<div class="activities">
+<div class="card"><img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2"><div class="card-content"><p>🎤 Live Music Nights</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420"><div class="card-content"><p>🎲 Board Games</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb"><div class="card-content"><p>🎨 Art & Painting</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"><div class="card-content"><p>📸 Photo Booth</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4"><div class="card-content"><p>🎧 DJ Nights</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1515168833906-d2a3b82b302a"><div class="card-content"><p>🎤 Open Mic</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d"><div class="card-content"><p>🧠 Quiz Nights</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1520975916090-3105956dac38"><div class="card-content"><p>🎮 Gaming Zone</p></div></div>
+</div>
+</section>
+
+<section class="section" id="events">
+<h2>Birthday & Party Events</h2>
+<p>Celebrate your special moments with us! We offer customized decorations and premium arrangements.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176"><div class="card-content"><p>Elegant Birthday Setup</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3"><div class="card-content"><p>Romantic Dinner Decoration</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce"><div class="card-content"><p>Party Celebration Setup</p></div></div>
+</div>
+</section>
+
+<section class="section" id="reviews">
+<h2>Customer Reviews</h2>
+<div style="position:relative; max-width:900px; margin:auto; display:flex; align-items:center;">
+<button class="arrow left" onclick="prevReview()">❮</button>
+<div id="review-container" style="display:flex; gap:20px; width:100%; justify-content:center;"></div>
+<button class="arrow right" onclick="nextReview()">❯</button>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact & Location</h2>
+<p>📍 New Town Café, Sector 18, City Center, India</p>
+<p>📞 Phone: +91 98765 43210</p>
+<p>📧 Email: contact@newtowncafe.com</p>
+</section>
+
+<footer>
+<p>© 2026 New Town Café</p>
+</footer>
+
+<script>
+function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});} 
+
+// Ambience Carousel
+const images=[
+"https://images.unsplash.com/photo-1554118811-1e0d58224f24",
+"https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb",
+"https://images.unsplash.com/photo-1466978913421-dad2ebd01d17"
+];
+let index=0;
+function showImage(){document.getElementById('carousel-img').src=images[index];}
+function nextImage(){index=(index+1)%images.length;showImage();}
+function prevImage(){index=(index-1+images.length)%images.length;showImage();}
+setInterval(nextImage,4000);
+
+// Reviews Carousel
+const reviews=[
+"⭐️⭐️⭐️⭐️⭐️ Amazing ambience and delicious food!",
+"⭐️⭐️⭐️⭐️⭐️ Loved the vibe and music!",
+"⭐️⭐️⭐️⭐️⭐️ Perfect for parties!",
+"⭐️⭐️⭐️⭐️⭐️ Beautiful interiors!",
+"⭐️⭐️⭐️⭐️⭐️ Amazing desserts!",
+"⭐️⭐️⭐️⭐️⭐️ Best date place!",
+"⭐️⭐️⭐️⭐️⭐️ Fun activities!",
+"⭐️⭐️⭐️⭐️⭐️ Very relaxing place!"
+];
+let reviewIndex=0;
+function renderReviews(){
+const container=document.getElementById('review-container');
+container.innerHTML='';
+for(let i=0;i<3;i++){
+let idx=(reviewIndex+i)%reviews.length;
+container.innerHTML+=`<div class="card"><div class="card-content"><p>${reviews[idx]}</p></div></div>`;
+}
+}
+function nextReview(){reviewIndex=(reviewIndex+1)%reviews.length;renderReviews();}
+function prevReview(){reviewIndex=(reviewIndex-1+reviews.length)%reviews.length;renderReviews();}
+
+// Init after DOM load
+document.addEventListener('DOMContentLoaded', renderReviews);
+// Fallback immediate render
+renderReviews();
+</script>
+
+</body>
+</html>
